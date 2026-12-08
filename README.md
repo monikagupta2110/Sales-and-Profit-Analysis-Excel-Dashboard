@@ -57,7 +57,7 @@ The dashboard covers the following analytical areas:
 
 ## Dashboard Preview
 
-*Dashboard screenshot will be added here.*
+![Sales and Profit Dashboard](Screenshot%202026-12-08%20153914.png)
 
 ## Key Insights
 
